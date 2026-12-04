@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="SubSnitch privacy policy: your data stays on your device.">
+<meta name="description" content="SubSnitch privacy policy: your subscriptions stay on your device.">
 <meta name="color-scheme" content="dark">
 <title>Privacy Policy — SubSnitch</title>
 <link rel="stylesheet" href="../style.css">
@@ -25,7 +25,7 @@
   <main>
     <h1>Privacy Policy</h1>
     <p class="lead">In short: everything you enter in SubSnitch is stored on your device. We do not receive your subscriptions and we do not collect data for ads or analytics.</p>
-    <p>Updated: November 22, 2026.</p>
+    <p>Updated: December 5, 2026.</p>
 
     <h2>What the app stores</h2>
     <p>The subscriptions you add (name, amount, currency, period, dates), your settings, exchange rates (ones you entered and ones downloaded from the internet) and a mark that Premium was purchased. All of it is stored only on your device, in the app's local database.</p>
@@ -50,9 +50,10 @@
     </ul>
 
     <h2>When the app goes online</h2>
-    <p>Only for exchange rates, buying Premium and checking its status:</p>
+    <p>Only for exchange rates, service logos, buying Premium and checking its status:</p>
     <ul>
       <li><strong>Exchange rates.</strong> No more than once a day the app downloads public rates from ExchangeRate-API (open.er-api.com) to show your spending in the currency you need. The request contains only a currency code (USD): no data about you, your subscriptions or your device, no cookies and no identifiers. As with any internet request, the service sees your device's IP address; the app does not store it or pass it on. Offline, the app uses the last saved rates or the ones you entered by hand.</li>
+      <li><strong>Service logos.</strong> To show subscription logos, the app sends Brandfetch the website address of the service (for example, netflix.com) and the app's public identifier. We do not send your amounts, dates, notes, the name of a subscription you created yourself, or any account data (the app has no accounts). No logo is requested for subscriptions you created yourself. Like any web request, it technically exposes your device's IP address to Brandfetch. We do not use this data for advertising or tracking. If a logo is not found or there is no connection, the app shows a letter tile. The app has no separate switch to turn logo loading off. More on how Brandfetch handles data: <a href="https://brandfetch.com/privacy">brandfetch.com/privacy</a>.</li>
       <li><strong>App Store</strong> processes the payment under Apple's rules.</li>
       <li><strong>RevenueCat</strong> is a service that confirms a purchase and its status. It receives an anonymous identifier created by the app, the purchase data (App Store receipt, product, price and dates) and technical data: the iOS and app versions and the store language and country. As with any internet request, its servers can see your device's IP address. Your subscriptions, amounts and other app data are not sent to it. RevenueCat's policy: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</li>
     </ul>
