@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Zásady ochrany osobních údajů SubSnitch: vaše předplatná zůstávají ve vašem zařízení.">
+<meta name="color-scheme" content="dark">
+<title>Zásady ochrany osobních údajů — SubSnitch</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="../en/index.html">Sub<span>Snitch</span></a>
+    <nav>
+      <a href="../en/index.html">Domů</a>
+      <a href="privacy.html" aria-current="page">Soukromí</a>
+      <a href="../en/support.html">Podpora</a>
+      <a class="lang" href="../privacy.html" hreflang="ru">RU</a>
+      <a class="lang" href="../ua/privacy.html" hreflang="uk">UA</a>
+      <a class="lang" href="../en/privacy.html" hreflang="en">EN</a>
+      <a class="lang" href="../pl/privacy.html" hreflang="pl">PL</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Zásady ochrany osobních údajů</h1>
+    <p class="lead">Stručně: vše, co do SubSnitch zadáte, se ukládá ve vašem zařízení a ve výchozím nastavení na vašem iCloudu. Vaše předplatná k nám nepřicházejí a nesbíráme žádná data pro reklamu ani analytiku.</p>
+    <p>Aktualizováno: 20. prosince 2026.</p>
+
+    <h2>Co aplikace ukládá</h2>
+    <p>Předplatná, která přidáte (název, částka, měna, období, data), vaše nastavení, směnné kurzy (zadané vámi i stažené z internetu) a údaj o tom, že byl zakoupen Premium. To vše je uloženo pouze ve vašem zařízení, v místní databázi aplikace.</p>
+    <p>Kopie na iCloudu (od verze 1.0.2). Ve výchozím nastavení aplikace uchovává kopii vašich předplatných, nastavení a vámi zadaných kurzů na vašem iCloudu (iCloud Drive), abyste je mohli obnovit po přeinstalování aplikace nebo na novém iPhonu. Tuto kopii ukládá Apple ve vašem účtu; my ji nevidíme a nemáme k ní přístup. Vypnout ji můžete v Nastavení → Data → „Záloha na iCloudu“.</p>
+    <p>Pokud máte zapnuté zálohování iPhonu (na iCloud nebo do počítače), může do zálohy patřit i databáze aplikace. Takové zálohy uchovává Apple ve vašem účtu; my k nim přístup nemáme.</p>
+
+    <h2>Import ze snímku obrazovky</h2>
+    <p>Snímek obrazovky vybíráte v systémovém výběru fotek: aplikace nezíská přístup k vaší knihovně fotek a vidí jen obrázek, který jste vybrali. Text se rozpoznává přímo v zařízení pomocí vestavěné technologie iOS (Apple Vision; angličtina, ruština, ukrajinština, polština, čeština a kazaština, pokud je vaše verze iOS podporuje). Obrázek ani rozpoznaný text se nikam neukládají ani neodesílají: do aplikace se přidají jen předplatná, která zaškrtnete.</p>
+
+    <h2>Import bankovního výpisu</h2>
+    <p>Pokud nahrajete bankovní výpis (soubor CSV, Excel nebo PDF, například od PrivatBank nebo monobank; PDF znamená výpis z monobank), vyberete soubor sami v aplikaci Soubory. Načte se a zpracuje pouze ve vašem zařízení a neodesílá se nám ani třetím stranám. Samotný soubor ani transakce v něm se neukládají: v aplikaci se uloží jen předplatná, která zaškrtnete, a datum posledního importu výpisu (abychom vám mohli připomenout jeho aktualizaci).</p>
+
+    <h2>Záloha</h2>
+    <p>Zálohu (soubor .subsnitch: předplatná, nastavení, vámi zadané kurzy) si ukládáte sami přes Sdílet na místo podle svého výběru, například do Souborů nebo na iCloud Drive. Aplikace ji nikam neodesílá. Obnovení zálohy nahradí data v aplikaci.</p>
+
+    <h2>Widgety</h2>
+    <p>Pro widgety na ploše a na zamčené obrazovce aplikace připravuje jeden soubor s nejbližšími platbami (název předplatného, písmeno a barva ikony, datum, částka; s Premium také měsíční součet, ušetřená částka a seznam názvů vašich předplatných pro výběr předplatného widgetu) a uchovává ho ve vašem telefonu, ve složce sdílené aplikací a jejími widgety (App Group). Widget tento soubor pouze čte: nemá přístup k síti, soubor se nikdy nikam neodesílá a není součástí zálohy .subsnitch; stejně jako databáze aplikace může být zahrnut do zálohy iPhonu. To, co widget zobrazuje, uvidí každý, kdo vidí vaši obrazovku. Na zamčené obrazovce jsou názvy a data vidět i při zamčeném telefonu, zatímco měsíční součet zůstává skrytý, dokud telefon neodemknete. Widgety přidáváte a odebíráte sami.</p>
+
+    <h2>Co aplikace nemá</h2>
+    <ul>
+      <li>Žádné účty ani registraci.</li>
+      <li>Žádný vlastní server: vaše předplatná se nám nikdy neodesílají.</li>
+      <li>Žádnou reklamu ani reklamní identifikátory.</li>
+      <li>Žádnou analytiku ani sledování.</li>
+      <li>Žádný přístup k vaší knihovně fotek, kontaktům ani poloze.</li>
+    </ul>
+
+    <h2>Kdy se aplikace připojuje k internetu</h2>
+    <p>Pouze kvůli směnným kurzům, logům služeb, nákupu Premium a ověření jeho stavu:</p>
+    <ul>
+      <li><strong>Směnné kurzy.</strong> Nejvýše jednou denně aplikace stahuje veřejné kurzy z ExchangeRate-API (open.er-api.com), aby mohla zobrazit vaše výdaje v měně, kterou potřebujete. Požadavek obsahuje pouze kód měny (USD): žádné údaje o vás, vašich předplatných ani zařízení, žádné cookies a žádné identifikátory. Jako u každého internetového požadavku služba vidí IP adresu vašeho zařízení; aplikace ji neukládá ani nikomu nepředává. Bez připojení aplikace používá naposledy uložené kurzy nebo kurzy, které jste zadali ručně.</li>
+      <li><strong>Loga služeb.</strong> Aby mohla zobrazit loga předplatných, aplikace posílá službě Brandfetch adresu webu služby (například netflix.com) a veřejný identifikátor aplikace. Neposíláme vaše částky, data, poznámky, název předplatného, které jste si vytvořili sami, ani žádné údaje o účtu (aplikace účty nemá). U předplatných, která jste si vytvořili sami, se logo nevyžaduje. Jako každý webový požadavek technicky prozrazuje službě Brandfetch IP adresu vašeho zařízení. Tato data nepoužíváme k reklamě ani ke sledování. Pokud se logo nenajde nebo není připojení, aplikace zobrazí dlaždici s písmenem. Aplikace nemá samostatný přepínač, kterým by šlo načítání log vypnout. Více o tom, jak Brandfetch nakládá s daty: <a href="https://brandfetch.com/privacy">brandfetch.com/privacy</a>.</li>
+      <li><strong>App Store</strong> zpracovává platbu podle pravidel společnosti Apple.</li>
+      <li><strong>RevenueCat</strong> je služba, která potvrzuje nákup a jeho stav. Dostává anonymní identifikátor vytvořený aplikací, údaje o nákupu (účtenku App Store, produkt, cenu a data) a technické údaje: verzi iOS a aplikace a jazyk a zemi obchodu. Jako u každého internetového požadavku mohou její servery vidět IP adresu vašeho zařízení. Vaše předplatná, částky ani jiná data z aplikace se jí neposílají. Zásady RevenueCat: <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</li>
+    </ul>
+
+    <h2>Oznámení</h2>
+    <p>Připomínky plateb se vytvářejí a zobrazují přímo v zařízení. Žádný server pro push oznámení se nepoužívá. Text připomínky (název předplatného a částka) se zobrazuje na zamčené obrazovce; skrýt ho můžete v Nastavení iPhonu → Oznámení → Zobrazovat náhledy.</p>
+
+    <h2>Jak smazat svá data</h2>
+    <ul>
+      <li>V aplikaci: Nastavení → Data → „Smazat všechna data“. Tím se smažou předplatná, nastavení, vámi zadané kurzy a připomínky (kurzy stažené z internetu a údaj o nákupu Premium zůstanou: nejsou to vaše data).</li>
+      <li>Smazáním aplikace se ze zařízení smažou všechna její data.</li>
+      <li>Kopie na iCloudu se smaže pomocí „Smazat všechna data“, nebo ručně: Nastavení iPhonu → [vaše jméno] → iCloud → Spravovat úložiště → SubSnitch.</li>
+      <li>Kopie uvnitř zálohy iPhonu se smažou spolu s touto zálohou.</li>
+      <li>Soubor .subsnitch (pokud jste ho vytvořili) zůstává tam, kam jste ho uložili, a smažete ho sami.</li>
+      <li>Údaje o nákupu u RevenueCat se mažou na požádání: napište na adresu níže a uveďte číslo objednávky Apple z potvrzení o nákupu. Aplikace neví, kdo jste, proto lze záznam najít jen podle tohoto čísla.</li>
+    </ul>
+
+    <h2>Podmínky použití</h2>
+    <p>SubSnitch nemá samostatnou uživatelskou smlouvu. Používání aplikace a nákup Premium se řídí standardní licenční smlouvou Apple s koncovým uživatelem pro aplikace z App Store (EULA): <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">apple.com/legal/…/stdeula</a>. Odkaz „Podmínky použití“ na obrazovce nákupu otevírá stejnou stránku.</p>
+
+    <h2>Děti</h2>
+    <p>Aplikace není určena ke shromažďování údajů o nikom, včetně dětí, a žádné údaje neshromažďuje.</p>
+
+    <h2>Kontakt</h2>
+    <p>Dotazy k ochraně osobních údajů a žádosti o smazání údajů o nákupu: <a href="mailto:subsnitch.support@gmail.com">subsnitch.support@gmail.com</a></p>
+  </main>
+  <footer>
+    <span>© 2026 SubSnitch</span>
+    <span>Žádné sledovače, reklama ani analytika. Tento web nepoužívá cookies ani externí skripty.</span>
+  </footer>
+</div>
+</body>
+</html>
